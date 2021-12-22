@@ -47,4 +47,6 @@
 
 Приложения к техническому заданию (если применимо):
 Техническое задание включает в себя следующие приложения, являющиеся неотъемлемой частью Документации:
+![Иллюстрация к проекту](https://psv4.userapi.com/c536132/u227657038/docs/d25/046c263fff15/ad_en.png?extra=ffFzI7DZGDFYgF760conBFvvwDFZi-MXVA2FHzbd8Xrx4gZt39FzfazOWBsJNqb5MPGzeYAOkGTIajfMhgvxRJNS2E3nHvqeHZeOMXr8kyoHZ-c8oxidAKIFl8z_AoV9Nop_H3jL92cHfL-TSlHq4pQ
+)
 
